@@ -10,7 +10,22 @@ sections:
     nav: HOME
     title: Abir Benzaamia
     href: '#page-top' # Default to '#<id>' if not specified
+
   - id: publications
     nav: PUBLICATIONS
     title: PUBLICATIONS
     icon: bi-file-text-fill
+
+  - id: academic_experience
+    nav: ACADEMIC EXPERIENCE
+    title: ACADEMIC EXPERIENCE
+    icon: bi-bullseye
+
+  - id: academic_service
+    nav: ACADEMIC SERVICE
+    title: ACADEMIC SERVICE
+    icon: bi-pencil-fill
+
+
+
+

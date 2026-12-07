@@ -10,5 +10,5 @@ I am Ph.D. candidate at Ecole Polytechnique supervised by [Oana Goga](https://ww
 [abir.benzaamia@inria.fr](mailto:abir.benzaamia@inria.fr)
 
 #### Education
-Ph.D., Computer Science, Data and AI, École Polytechnique, Institut Polytechnique de Paris – Palaiseau, France, Since 2024.\
-*Double Degree*: Engineering and Master’s in Computer Science (Software Engineering), Higher National School of Computer Science (ESI) – Algiers, Algeria, 2018—2023.
+- <strong>Ph.D. in Computer Science, Data and AI</strong> - École Polytechnique, Institut Polytechnique de Paris, Palaiseau, France, Since 2024.
+- <strong>*Double Degree*: Engineering and Master’s in Computer Science (Software Engineering)</strong> - Higher National School of Computer Science (ESI), Algiers, Algeria, 2018—2023.
